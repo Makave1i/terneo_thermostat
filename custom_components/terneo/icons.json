@@ -1,0 +1,59 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "relay": { "default": "mdi:radiator-off", "state": { "on": "mdi:radiator" } },
+      "floor_limit_active": { "default": "mdi:thermometer-alert" },
+      "preheat_active": { "default": "mdi:timer-play-outline" },
+      "proportional_mode_active": { "default": "mdi:sine-wave" },
+      "digital_floor_sensor": { "default": "mdi:chip" },
+      "lan_block": { "default": "mdi:lan-disconnect" },
+      "auto_button_lock_disabled": { "default": "mdi:gesture-tap-button" }
+    },
+    "sensor": {
+      "operating_mode": { "default": "mdi:calendar-clock" },
+      "network_block": { "default": "mdi:shield-lock-outline" },
+      "reset_reason": { "default": "mdi:restart-alert" },
+      "schedule_period": { "default": "mdi:calendar-today" },
+      "max_schedule_periods": { "default": "mdi:calendar-range" }
+    },
+    "switch": {
+      "power": { "default": "mdi:power" },
+      "children_lock": { "default": "mdi:lock" },
+      "preheat": { "default": "mdi:timer-play-outline" },
+      "open_window_control": { "default": "mdi:window-open-variant" },
+      "night_brightness": { "default": "mdi:weather-night" },
+      "cooling_mode": { "default": "mdi:snowflake" },
+      "inverted_relay": { "default": "mdi:electric-switch" },
+      "cloud_block": { "default": "mdi:cloud-lock-outline" }
+    },
+    "number": {
+      "hysteresis": { "default": "mdi:thermometer-lines" },
+      "floor_correction": { "default": "mdi:thermometer-plus" },
+      "air_correction": { "default": "mdi:thermometer-plus" },
+      "upper_limit": { "default": "mdi:thermometer-chevron-up" },
+      "lower_limit": { "default": "mdi:thermometer-chevron-down" },
+      "upper_air_limit": { "default": "mdi:thermometer-chevron-up" },
+      "lower_air_limit": { "default": "mdi:thermometer-chevron-down" },
+      "brightness": { "default": "mdi:brightness-6" },
+      "proportional_on_time": { "default": "mdi:timer-cog-outline" },
+      "away_floor_temperature": { "default": "mdi:airplane" },
+      "away_air_temperature": { "default": "mdi:airplane" }
+    },
+    "select": {
+      "sensor_type": { "default": "mdi:thermometer-probe" },
+      "control_type": { "default": "mdi:tune-vertical" }
+    },
+    "time": {
+      "night_brightness_start": { "default": "mdi:weather-night" },
+      "night_brightness_end": { "default": "mdi:weather-sunny" }
+    },
+    "datetime": {
+      "away_start": { "default": "mdi:airplane-takeoff" },
+      "away_end": { "default": "mdi:airplane-landing" }
+    }
+  },
+  "services": {
+    "get_schedule": { "service": "mdi:calendar-search" },
+    "set_schedule": { "service": "mdi:calendar-edit" }
+  }
+}

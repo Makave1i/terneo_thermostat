@@ -1,0 +1,30 @@
+get_schedule:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: terneo
+          domain: climate
+
+set_schedule:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          integration: terneo
+          domain: climate
+    day:
+      required: true
+      example: '["mon", "tue", "wed", "thu", "fri"]'
+      selector:
+        select:
+          multiple: true
+          translation_key: day
+          options: [mon, tue, wed, thu, fri, sat, sun]
+    periods:
+      required: true
+      example: '[{"time": "06:00", "temperature": 28}, {"time": "09:00", "temperature": 22}]'
+      selector:
+        object:

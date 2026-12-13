@@ -1,0 +1,320 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose a thermostat",
+        "description": "These thermostats were found on your network.",
+        "data": {
+          "device": "Thermostat"
+        }
+      },
+      "manual": {
+        "title": "Thermostat address",
+        "description": "Enter the IP address of the thermostat. It is shown on the thermostat when you press ≡ until **iP** appears (only while it is not connected to the terneo cloud).",
+        "data": {
+          "host": "IP address"
+        },
+        "data_description": {
+          "host": "For example 192.168.1.50"
+        }
+      },
+      "blocked": {
+        "title": "Local control is blocked",
+        "description": "The thermostat ignores changes over the local network while its menu item **bLc** is set to **LAn** (the factory default). On the thermostat, open the menu (press ≡ until **bLc** appears) and set it to **oFF**.\n\nYou can add the thermostat now; it will be read-only until you change the setting."
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the thermostat. Check the IP address and that it is on the same network."
+    },
+    "abort": {
+      "already_configured": "This thermostat is already configured; its address has been updated."
+    }
+  },
+  "selector": {
+    "device": {
+      "options": {
+        "manual": "Enter the address manually"
+      }
+    },
+    "day": {
+      "options": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "relay": {
+        "name": "Heating"
+      },
+      "floor_limit_active": {
+        "name": "Floor limit active"
+      },
+      "floor_sensor_open": {
+        "name": "Floor sensor disconnected"
+      },
+      "floor_sensor_short": {
+        "name": "Floor sensor short circuit"
+      },
+      "air_sensor_open": {
+        "name": "Air sensor disconnected"
+      },
+      "air_sensor_short": {
+        "name": "Air sensor short circuit"
+      },
+      "preheat_active": {
+        "name": "Preheating"
+      },
+      "open_window_active": {
+        "name": "Open window detected"
+      },
+      "overheat": {
+        "name": "Internal overheat"
+      },
+      "clock_problem": {
+        "name": "Clock problem"
+      },
+      "no_overheat_control": {
+        "name": "Overheat protection unavailable"
+      },
+      "proportional_mode_active": {
+        "name": "Proportional mode"
+      },
+      "digital_floor_sensor": {
+        "name": "Digital floor sensor"
+      },
+      "zero_cross_problem": {
+        "name": "Mains zero-crossing problem"
+      },
+      "lan_block": {
+        "name": "Local control blocked"
+      },
+      "auto_button_lock_disabled": {
+        "name": "Automatic button lock disabled"
+      }
+    },
+    "climate": {
+      "thermostat": {
+        "name": "Thermostat"
+      }
+    },
+    "sensor": {
+      "floor_temperature": {
+        "name": "Floor temperature"
+      },
+      "air_temperature": {
+        "name": "Air temperature"
+      },
+      "overheat_sensor_temperature": {
+        "name": "Internal temperature"
+      },
+      "mcu_temperature": {
+        "name": "Controller temperature"
+      },
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "schedule": "Schedule",
+          "manual": "Manual",
+          "away": "Away",
+          "temporary": "Temporary"
+        }
+      },
+      "network_block": {
+        "name": "Network control block",
+        "state": {
+          "none": "None",
+          "cloud": "Cloud",
+          "lan": "Local network",
+          "both": "Cloud and local network"
+        }
+      },
+      "wifi_signal": {
+        "name": "Wi-Fi signal"
+      },
+      "reset_reason": {
+        "name": "Last restart reason"
+      },
+      "schedule_period": {
+        "name": "Schedule period"
+      },
+      "max_schedule_periods": {
+        "name": "Max schedule periods per day"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      },
+      "children_lock": {
+        "name": "Child lock"
+      },
+      "preheat": {
+        "name": "Preheat"
+      },
+      "open_window_control": {
+        "name": "Open window detection"
+      },
+      "night_brightness": {
+        "name": "Night brightness"
+      },
+      "cooling_mode": {
+        "name": "Cooling mode"
+      },
+      "inverted_relay": {
+        "name": "Inverted relay (NC)"
+      },
+      "cloud_block": {
+        "name": "Block cloud control"
+      }
+    },
+    "number": {
+      "hysteresis": {
+        "name": "Hysteresis"
+      },
+      "floor_correction": {
+        "name": "Floor sensor correction"
+      },
+      "air_correction": {
+        "name": "Air sensor correction"
+      },
+      "upper_limit": {
+        "name": "Maximum floor temperature"
+      },
+      "lower_limit": {
+        "name": "Minimum floor temperature"
+      },
+      "upper_air_limit": {
+        "name": "Maximum air temperature"
+      },
+      "lower_air_limit": {
+        "name": "Minimum air temperature"
+      },
+      "min_floor_extended": {
+        "name": "Minimum floor temperature (extended mode)"
+      },
+      "max_floor_extended": {
+        "name": "Maximum floor temperature (extended mode)"
+      },
+      "away_floor_temperature": {
+        "name": "Away floor temperature"
+      },
+      "away_air_temperature": {
+        "name": "Away air temperature"
+      },
+      "brightness": {
+        "name": "Display brightness"
+      },
+      "proportional_on_time": {
+        "name": "Proportional mode on-time"
+      },
+      "connected_power": {
+        "name": "Connected load power"
+      }
+    },
+    "select": {
+      "sensor_type": {
+        "name": "Floor sensor type",
+        "state": {
+          "r4_7k": "4.7 kΩ",
+          "r6_8k": "6.8 kΩ",
+          "r10k": "10 kΩ",
+          "r12k": "12 kΩ",
+          "r15k": "15 kΩ",
+          "r33k": "33 kΩ",
+          "r47k": "47 kΩ"
+        }
+      },
+      "control_type": {
+        "name": "Control by",
+        "state": {
+          "floor": "Floor temperature",
+          "air": "Air temperature",
+          "extended": "Air, with floor limits"
+        }
+      }
+    },
+    "time": {
+      "night_brightness_start": {
+        "name": "Night brightness start"
+      },
+      "night_brightness_end": {
+        "name": "Night brightness end"
+      }
+    },
+    "datetime": {
+      "away_start": {
+        "name": "Away start"
+      },
+      "away_end": {
+        "name": "Away end"
+      }
+    }
+  },
+  "exceptions": {
+    "blocked": {
+      "message": "The thermostat did not accept the change ({error}). Set its menu item bLc to oFF to allow local control."
+    },
+    "write_failed": {
+      "message": "Could not send the change to the thermostat: {error}"
+    },
+    "not_terneo": {
+      "message": "{entity_id} is not a terneo thermostat."
+    },
+    "not_loaded": {
+      "message": "The thermostat for {entity_id} is not loaded."
+    },
+    "duplicate_period": {
+      "message": "Two schedule periods start at the same time."
+    },
+    "too_many_periods": {
+      "message": "The thermostat supports at most {max} periods per day."
+    }
+  },
+  "issues": {
+    "lan_block": {
+      "title": "{name}: local control is blocked",
+      "description": "The thermostat ignores changes over the local network while its menu item **bLc** is set to **LAn** (the factory default). On the thermostat, open the menu (press ≡ until **bLc** appears) and set it to **oFF**. Until then Home Assistant can read the thermostat but not change it."
+    },
+    "deprecated_yaml": {
+      "title": "terneo YAML configuration was imported",
+      "description": "Your `climate: - platform: terneo` configuration has been imported and the thermostat now appears under Settings → Devices & services. Remove the terneo entry from configuration.yaml and restart Home Assistant."
+    }
+  },
+  "services": {
+    "get_schedule": {
+      "name": "Get schedule",
+      "description": "Reads the weekly schedule from the thermostat.",
+      "fields": {
+        "entity_id": {
+          "name": "Thermostat",
+          "description": "The terneo climate entity."
+        }
+      }
+    },
+    "set_schedule": {
+      "name": "Set schedule",
+      "description": "Replaces the schedule of the selected days.",
+      "fields": {
+        "entity_id": {
+          "name": "Thermostat",
+          "description": "The terneo climate entity."
+        },
+        "day": {
+          "name": "Days",
+          "description": "Days to replace."
+        },
+        "periods": {
+          "name": "Periods",
+          "description": "List of periods: the time each starts and the temperature to hold until the next one."
+        }
+      }
+    }
+  }
+}
