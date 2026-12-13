@@ -1,16 +1,14 @@
 {
   "domain": "terneo",
   "name": "Terneo Thermostat",
-  "documentation": "https://github.com/Makave1i/terneo_thermostat",
-  "version": "1.0.1",
-  "requirements": [
-    "requests",
-    "voluptuous",
-    "simplejson"
-  ],
+  "codeowners": ["@Makave1i", "@DevRedOWL", "@leonid-shevtsov"],
+  "config_flow": true,
   "dependencies": [],
-  "codeowners": [
-    "@Makave1i",
-    "@DevRedOWL"
-  ]
+  "documentation": "https://github.com/Makave1i/terneo_thermostat",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/Makave1i/terneo_thermostat/issues",
+  "loggers": ["custom_components.terneo"],
+  "requirements": [],
+  "version": "2.0.0"
 }
